@@ -7,14 +7,11 @@
 
 body {
   font-family: 'Be Vietnam Pro', -apple-system, BlinkMacSystemFont, sans-serif;
-  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  background: linear-gradient(135deg, #1E3A8A 0%, #3B82F6 50%, #8B5CF6 100%);
   min-height: 100vh;
-  background-image: url('/resources/bg.jpg');
-  background-size: cover;
-  background-position: center;
-  background-attachment: fixed;
   color: #333;
   position: relative;
+  background-attachment: fixed;
 }
 
 body::before {
