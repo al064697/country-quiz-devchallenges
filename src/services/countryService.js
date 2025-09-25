@@ -15,7 +15,7 @@ const API_BASE_URL = 'https://restcountries.com/v3.1';
 export const fetchAllCountries = async () => {
   try {
     const response = await fetch(
-      `${API_BASE_URL}/all?fields=name,capital,population,region,subregion,flags,currencies,languages,area,borders`
+      `${API_BASE_URL}/all?fields=name,capital,population,region,flags`
     );
     
     if (!response.ok) {
