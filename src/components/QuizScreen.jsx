@@ -54,8 +54,6 @@ const QuizScreen = ({
     <div className="quiz-screen screen active">
       <div className="quiz-card">
         <div className="quiz-header">
-          <h1 className="quiz-title">{GAME_MESSAGES.QUIZ_TITLE}</h1>
-          
           {/* Indicadores de progreso */}
           <div className="progress-indicators">
             {Array.from({ length: totalQuestions }, (_, index) => (

@@ -249,7 +249,7 @@ export const COUNTRY_TRANSLATIONS = {
 // Mensajes del juego
 export const GAME_MESSAGES = {
   // Títulos
-  QUIZ_TITLE: 'Quiz de Países',
+  QUIZ_TITLE: 'Country Quizz',
   CONGRATULATIONS: '¡Felicitaciones!',
   
   // Puntuación

@@ -45,14 +45,37 @@ function App() {
     generateNewQuestions
   } = useCountryQuiz();
 
-  // Solo 3 ventanas principales: Start, Quiz, Results
-  if (gameState === GAME_STATES.START || loading) {
-    return <StartScreen onStart={startGame} loading={loading} error={error} />;
-  }
-
   return (
     <div className="app">
+      {/* Header global con branding */}
+      <header className="app-header">
+        <div className="header-left">
+          <div className="devchallenges-logo">
+            <span className="logo-icon">⚡</span>
+            <span className="logo-text">devChallenges.io</span>
+          </div>
+        </div>
+        
+        <div className="header-center">
+          <h1 className="app-title">
+            <span className="title-country">Country</span>
+            <span className="title-quizz">Quizz</span>
+          </h1>
+        </div>
+        
+        <div className="header-right">
+          <div className="developer-badge">
+            <span className="badge-title">Frontend developer</span>
+            <span className="badge-skills">HTML, CSS, JS, API</span>
+          </div>
+        </div>
+      </header>
+
       <div className="container">
+        {/* Solo 3 ventanas principales: Start, Quiz, Results */}
+        {(gameState === GAME_STATES.START || loading) && (
+          <StartScreen onStart={startGame} loading={loading} error={error} />
+        )}
         {gameState === GAME_STATES.PLAYING && (
           <QuizScreen
             question={questions[currentQuestionIndex]}

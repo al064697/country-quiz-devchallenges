@@ -44,13 +44,130 @@ body::before {
   flex-direction: column;
 }
 
+/* Header global */
+.app-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 40px;
+  position: relative;
+  z-index: 10;
+}
+
+.header-left {
+  flex: 1;
+}
+
+.devchallenges-logo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #FFFFFF;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.logo-icon {
+  color: #F65895;
+  font-size: 1.2rem;
+}
+
+.header-center {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.app-title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin: 0;
+  letter-spacing: -0.02em;
+}
+
+.title-country {
+  color: #F65895;
+}
+
+.title-quizz {
+  color: #FFFFFF;
+}
+
+.header-right {
+  flex: 1;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.developer-badge {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  color: #FFFFFF;
+}
+
+.badge-title {
+  font-weight: 600;
+  font-size: 1rem;
+  margin-bottom: 2px;
+}
+
+.badge-skills {
+  font-size: 0.85rem;
+  color: rgba(255, 255, 255, 0.8);
+  font-weight: 400;
+}
+
+/* Responsive para el header */
+@media (max-width: 768px) {
+  .app-header {
+    padding: 15px 20px;
+    flex-direction: column;
+    gap: 15px;
+  }
+  
+  .header-left, .header-right {
+    flex: none;
+  }
+  
+  .app-title {
+    font-size: 2rem;
+  }
+  
+  .developer-badge {
+    align-items: center;
+  }
+}
+
+@media (max-width: 480px) {
+  .app-header {
+    padding: 10px 15px;
+  }
+  
+  .app-title {
+    font-size: 1.8rem;
+  }
+  
+  .devchallenges-logo {
+    font-size: 0.8rem;
+  }
+  
+  .badge-title {
+    font-size: 0.9rem;
+  }
+  
+  .badge-skills {
+    font-size: 0.75rem;
+  }
+}
+
+/* Container principal ajustado */
 .container {
   display: flex;
   justify-content: center;
   align-items: center;
-  min-height: 100vh;
-  padding: 20px;
   flex: 1;
+  padding: 20px;
 }
 
 .screen {

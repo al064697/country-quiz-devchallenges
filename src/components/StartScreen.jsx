@@ -33,7 +33,6 @@ function StartScreen({ onStart, loading, error }) {
         
         {/* Contenido principal */}
         <div className="start-content">
-          <h1 className="game-title">Country Quiz</h1>
           {loading ? (
             <p className="game-subtitle">Cargando países del mundo... 🌎</p>
           ) : error ? (
