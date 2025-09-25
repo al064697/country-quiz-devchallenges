@@ -38,7 +38,7 @@ export const useCountryQuiz = () => {
   // Función para iniciar el juego desde la pantalla de inicio
   const startGame = async () => {
     try {
-      setGameState(GAME_STATES.LOADING);
+      setLoading(true);
       setError(null);
       
       const countriesData = await fetchAllCountries();
@@ -48,6 +48,7 @@ export const useCountryQuiz = () => {
       const newQuestions = generateQuestions(countriesData, totalQuestions);
       setQuestions(newQuestions);
       setCurrentQuestionIndex(0);
+      setLoading(false);
       setScore(0);
       setUserAnswers([]);
       setHasAnsweredCurrent(false);
@@ -57,7 +58,7 @@ export const useCountryQuiz = () => {
     } catch (error) {
       console.error('Error al iniciar el juego:', error);
       setError('Error de conexión. Por favor, intenta de nuevo.');
-      setGameState(GAME_STATES.ERROR);
+      setLoading(false);
     }
   };
 

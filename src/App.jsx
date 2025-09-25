@@ -19,7 +19,6 @@ import './styles/animations.css';
 import './styles/start.css';
 import QuizScreen from './components/QuizScreen';
 import ResultScreen from './components/ResultScreen';
-import LoadingScreen from './components/LoadingScreen';
 import StartScreen from './components/StartScreen';
 import { useCountryQuiz } from './hooks/useCountryQuiz';
 import { GAME_STATES, GAME_MESSAGES } from './constants/gameConstants';
@@ -46,28 +45,9 @@ function App() {
     generateNewQuestions
   } = useCountryQuiz();
 
-  if (gameState === GAME_STATES.START) {
-    return <StartScreen onStart={startGame} />;
-  }
-
-  if (loading || gameState === GAME_STATES.LOADING) {
-    return <LoadingScreen />;
-  }
-
-  if (error || gameState === GAME_STATES.ERROR) {
-    return (
-      <div className="app">
-        <div className="container">
-          <div className="error-container">
-            <h2>{GAME_MESSAGES.ERROR_LOADING}</h2>
-            <p>{error}</p>
-            <button onClick={() => window.location.reload()}>
-              {GAME_MESSAGES.TRY_AGAIN}
-            </button>
-          </div>
-        </div>
-      </div>
-    );
+  // Solo 3 ventanas principales: Start, Quiz, Results
+  if (gameState === GAME_STATES.START || loading) {
+    return <StartScreen onStart={startGame} loading={loading} error={error} />;
   }
 
   return (

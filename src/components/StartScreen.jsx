@@ -16,7 +16,7 @@ import React from 'react';
 /**
  * Componente de pantalla de inicio
  */
-function StartScreen({ onStart }) {
+function StartScreen({ onStart, loading, error }) {
   return (
     <div className="start-screen">
       <div className="start-container">
@@ -34,14 +34,21 @@ function StartScreen({ onStart }) {
         {/* Contenido principal */}
         <div className="start-content">
           <h1 className="game-title">Country Quiz</h1>
-          <p className="game-subtitle">¿Qué tanto sabes sobre países?</p>
+          {loading ? (
+            <p className="game-subtitle">Cargando países del mundo... 🌎</p>
+          ) : error ? (
+            <p className="game-subtitle error-text">Error al cargar. Intenta de nuevo.</p>
+          ) : (
+            <p className="game-subtitle">¿Qué tanto sabes sobre países?</p>
+          )}
           
           <button 
             className="start-button"
             onClick={onStart}
+            disabled={loading}
             type="button"
           >
-            Comenzar Quiz
+            {loading ? 'Cargando...' : 'Comenzar Quiz'}
           </button>
         </div>
         
