@@ -98,15 +98,14 @@ export const useCountryQuiz = () => {
       setScore(prev => prev + 1);
     }
 
-    // Auto-avanzar después del tiempo configurado
-    setTimeout(() => {
-      if (currentQuestionIndex < questions.length - 1) {
-        nextQuestion();
-      } else {
-        // Quiz terminado
+    // Verificar si todas las preguntas han sido respondidas
+    const answeredCount = newUserAnswers.filter(answer => answer !== undefined).length;
+    if (answeredCount === questions.length) {
+      // Todas las preguntas respondidas - terminar quiz
+      setTimeout(() => {
         setGameState(GAME_STATES.FINISHED);
-      }
-    }, GAME_CONSTANTS.AUTO_ADVANCE_DELAY);
+      }, 1500); // Dar tiempo para ver la respuesta
+    }
   };
 
   const nextQuestion = () => {
