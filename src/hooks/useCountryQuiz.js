@@ -28,7 +28,7 @@ export const useCountryQuiz = () => {
   const [currentQuestionIndex, setCurrentQuestionIndex] = useState(0);
   const [score, setScore] = useState(0);
   const [userAnswers, setUserAnswers] = useState([]);
-  const [loading, setLoading] = useState(true);
+  const [loading, setLoading] = useState(false);
   const [error, setError] = useState(null);
   const [gameState, setGameState] = useState(GAME_STATES.START);
   const [hasAnsweredCurrent, setHasAnsweredCurrent] = useState(false);

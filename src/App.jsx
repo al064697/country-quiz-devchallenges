@@ -70,6 +70,8 @@ function App() {
           <ResultScreen
             score={score}
             totalQuestions={questions.length}
+            questions={questions}
+            userAnswers={userAnswers}
             onPlayAgain={resetQuiz}
           />
         )}

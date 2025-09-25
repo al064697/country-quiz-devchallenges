@@ -44,10 +44,76 @@
   font-size: 1.5rem;
   font-weight: bold;
   color: white;
-  margin-bottom: 20px;
+  margin-bottom: 30px;
   padding: 20px;
   background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
   border-radius: 15px;
+}
+
+.score-breakdown {
+  margin-bottom: 30px;
+}
+
+.score-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px 20px;
+  margin-bottom: 10px;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+}
+
+.score-item.correct {
+  border-left: 4px solid #10B981;
+}
+
+.score-item.wrong {
+  border-left: 4px solid #EF4444;
+}
+
+.score-item.answered {
+  border-left: 4px solid #3B82F6;
+}
+
+.score-icon {
+  font-size: 1.2rem;
+  margin-right: 10px;
+}
+
+.score-label {
+  color: rgba(255, 255, 255, 0.9);
+  font-weight: 500;
+  flex: 1;
+  text-align: left;
+}
+
+.score-value {
+  color: #FFFFFF;
+  font-weight: 700;
+  font-size: 1.1rem;
+}
+
+.score-percentage {
+  margin-bottom: 30px;
+  padding: 20px;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 15px;
+  backdrop-filter: blur(10px);
+}
+
+.percentage-value {
+  display: block;
+  font-size: 2.5rem;
+  font-weight: 800;
+  color: #FFFFFF;
+  margin-bottom: 5px;
+}
+
+.percentage-label {
+  color: rgba(255, 255, 255, 0.8);
+  font-size: 1rem;
   box-shadow: 0 8px 25px rgba(240, 147, 251, 0.4);
 }
 
