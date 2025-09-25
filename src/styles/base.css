@@ -7,22 +7,16 @@
 
 body {
   font-family: 'Be Vietnam Pro', -apple-system, BlinkMacSystemFont, sans-serif;
-  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-  background-image: url('/resources/bg.jpg');
-  background-size: cover;
-  background-position: center;
-  background-attachment: fixed;
-  background-repeat: no-repeat;
+  background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
   min-height: 100vh;
   color: #333;
   position: relative;
 }
 
-/* Responsive background para mobile */
+/* Gradiente consistente en todos los dispositivos */
 @media (max-width: 768px) {
   body {
-    background-image: url('/resources/bg-sm.jpg');
-    background-attachment: scroll;
+    background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
   }
 }
 
